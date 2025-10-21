@@ -1,0 +1,68 @@
+body{
+    background-color: azure;
+}
+
+#wrapper{
+    background-color: bisque;
+    width: 80%;
+    margin: 0 auto;
+}
+
+h1{
+    color: red;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav li{
+    display: inline;
+}
+
+nav a{
+    text-decoration: none;
+    padding-right: 10px;
+}
+
+nav a:link{
+    color: aqua;
+}
+
+nav a:visited{
+    color: brown;
+}
+
+nav a:hover{
+    color: yellow;
+}
+
+nav a:active{
+    color: blue;
+}
+
+div footer{
+    margin: 0 auto;
+}
+
+h1{
+    font-size: 3em
+}
+
+/* CSS adjustment for tablets */
+@media only screen and (max-width: 1024px) {
+    h1{
+        font-size: 2em;
+        color: blue;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+}
+
+/* CSS Adjustments for smartphone */
+@media only screen and (max-width: 768px) {
+    h1{
+        font-size: 1.5em;
+        color: blueviolet;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    }
+}
